@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DEFRI Downloader</title>
+  <meta name="description" content="DEFRI Downloader: simpan & preview link TikTok via embed resmi, plus download untuk file milik sendiri." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">D</div>
+      <div>
+        <div class="name">DEFRI Downloader</div>
+        <div class="tag">Link Saver • Embed Viewer • Own-file Download</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app">
+    <nav class="tabs">
+      <button class="tab active" data-tab="links">Link TikTok</button>
+      <button class="tab" data-tab="own">File Saya</button>
+    </nav>
+
+    <section class="panel" id="tab-links">
+      <div class="card">
+        <h2>Simpen Link TikTok</h2>
+        <div class="form">
+          <input id="url" placeholder="Tempel link TikTok…" />
+          <input id="note" placeholder="Judul / catatan (opsional)" />
+          <button id="save" class="primary">Simpan</button>
+        </div>
+        <p id="msg" class="msg"></p>
+      </div>
+
+      <div class="card">
+        <h2>Daftar Tersimpan</h2>
+        <div id="list" class="list"></div>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="tab-own">
+      <div class="card">
+        <h2>Download File Milik Sendiri</h2>
+        <input id="file" type="file" />
+        <button id="addFile" class="primary">Tambahkan</button>
+        <p id="fileMsg" class="msg"></p>
+      </div>
+
+      <div class="card">
+        <h2>File Siap Download</h2>
+        <div id="fileList" class="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="year"></span> DEFRI Downloader</small>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

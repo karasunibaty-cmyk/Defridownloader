@@ -1,0 +1,12 @@
+body{margin:0;font-family:system-ui;background:#0b0b0f;color:#fff}
+.topbar{padding:14px;border-bottom:1px solid #2a2a3a}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:40px;height:40px;border-radius:12px;background:#2d6cdf;display:grid;place-items:center;font-weight:800}
+.app{padding:14px}
+.tabs{display:flex;gap:8px}
+.tab{flex:1;padding:12px;border-radius:10px;border:1px solid #2a2a3a;background:#141421;color:#fff}
+.tab.active{background:#2d6cdf}
+.card{background:#141421;border:1px solid #2a2a3a;border-radius:14px;padding:14px;margin-top:14px}
+.hidden{display:none}
+.list{margin-top:10px}
+.primary{background:#2d6cdf;color:#fff;border:none;padding:10px 14px;border-radius:10px}
